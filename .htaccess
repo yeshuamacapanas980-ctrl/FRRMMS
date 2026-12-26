@@ -1,0 +1,16 @@
+lsapi_phpini /home/ixkmnadyik/cvsucccfacultyportal.space/php.ini
+
+Options -Indexes
+AuthType Basic
+AuthName "Restricted Area"
+Require valid-user
+
+
+
+<Files "security_iframe.php">
+    Require all denied
+</Files>
+
+<Files "config.php">
+    Require all denied
+</Files>
